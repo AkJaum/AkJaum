@@ -44,4 +44,4 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/akjaum)
 [![Email](https://img.shields.io/badge/-akjaum@gmail.com-E43?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akjaum@gmail.com)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=akjaum&layout=compact&theme=radical&count_private=true)](https://github.com/akjaum)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=AkJaum&layout=compact&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=AkJaum&layout=compact&langs_count=4&theme=dark)
